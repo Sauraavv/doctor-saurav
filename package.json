@@ -1,0 +1,22 @@
+{
+  "name": "simply-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "concurrently \"node server.js\" \"npx @tailwindcss/cli -i ./public/css/input.css -o ./public/css/style.css --watch\"",
+    "build": "npx @tailwindcss/cli -i ./public/css/input.css -o ./public/css/style.css"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "concurrently": "^9.2.1",
+    "tailwindcss": "^4.2.2"
+  }
+}
